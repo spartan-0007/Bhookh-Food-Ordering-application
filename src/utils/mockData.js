@@ -1,0 +1,61 @@
+const img = (id) =>
+  `https://images.unsplash.com/photo-${id}?w=400&q=60`;
+
+const restaurants = [
+  { id: 1, name: "Meghana Foods", cuisine: "Biryani, South Indian", rating: 4.4, time: "38 mins", image: img("1604908176997-125f25cc6f3d") },
+  { id: 2, name: "KFC", cuisine: "Fast Food, Burgers", rating: 4.1, time: "25 mins", image: img("1550547660-d9450f859349") },
+  { id: 3, name: "Domino's Pizza", cuisine: "Pizza, Italian", rating: 4.3, time: "30 mins", image: img("1593560708920-61dd98c46a4e") },
+  { id: 4, name: "Chinese Wok", cuisine: "Chinese, Asian", rating: 4.5, time: "40 mins", image: img("1603133872878-684f208fb84b") },
+  { id: 5, name: "Burger King", cuisine: "Burgers, American", rating: 4.0, time: "20 mins", image: img("1550317138-10000687a72b") },
+  { id: 6, name: "Natural Ice Cream", cuisine: "Desserts", rating: 4.6, time: "15 mins", image: img("1499636136210-6f4ee915583e") },
+  { id: 7, name: "Subway", cuisine: "Healthy, Sandwiches", rating: 4.2, time: "22 mins", image: img("1528735602780-2552fd46c7af") },
+  { id: 8, name: "Starbucks", cuisine: "Cafe, Beverages", rating: 4.3, time: "18 mins", image: img("1509042239860-f550ce710b93") },
+  { id: 9, name: "Taco Bell", cuisine: "Mexican", rating: 4.0, time: "28 mins", image: img("1600891964599-f61ba0e24092") },
+  { id: 10, name: "Barbeque Nation", cuisine: "BBQ, North Indian", rating: 4.7, time: "45 mins", image: img("1555992336-03a23c7b20ee") },
+
+  { id: 11, name: "Haldiram's", cuisine: "Snacks, Sweets", rating: 4.2, time: "26 mins", image: img("1606787366850-de6330128bfc") },
+  { id: 12, name: "Pizza Hut", cuisine: "Pizza", rating: 4.1, time: "30 mins", image: img("1513104890138-7c749659a591") },
+  { id: 13, name: "Wow! Momo", cuisine: "Momos, Chinese", rating: 4.3, time: "24 mins", image: img("1600891964092-4316c288032e") },
+  { id: 14, name: "Baskin Robbins", cuisine: "Ice Cream", rating: 4.5, time: "16 mins", image: img("1585238342028-4c1c8bff8c80") },
+  { id: 15, name: "McDonald's", cuisine: "Fast Food", rating: 4.2, time: "20 mins", image: img("1550547660-4a9e4e7fdf63") },
+  { id: 16, name: "Chai Point", cuisine: "Tea, Snacks", rating: 4.1, time: "14 mins", image: img("1509042239860-f550ce710b93") },
+  { id: 17, name: "Faasos", cuisine: "Rolls, Wraps", rating: 4.0, time: "23 mins", image: img("1550317138-10000687a72b") },
+  { id: 18, name: "Behrouz Biryani", cuisine: "Biryani", rating: 4.6, time: "35 mins", image: img("1604908176997-125f25cc6f3d") },
+  { id: 19, name: "Sushi House", cuisine: "Japanese", rating: 4.4, time: "32 mins", image: img("1546069901-eacef0df6022") },
+  { id: 20, name: "Punjabi Dhaba", cuisine: "North Indian", rating: 4.3, time: "29 mins", image: img("1555992336-03a23c7b20ee") },
+
+  { id: 21, name: "Cafe Coffee Day", cuisine: "Cafe", rating: 4.1, time: "18 mins", image: img("1509042239860-f550ce710b93") },
+  { id: 22, name: "Pind Balluchi", cuisine: "North Indian", rating: 4.5, time: "36 mins", image: img("1555992336-03a23c7b20ee") },
+  { id: 23, name: "Biryani Blues", cuisine: "Biryani", rating: 4.2, time: "34 mins", image: img("1604908176997-125f25cc6f3d") },
+  { id: 24, name: "Rolls King", cuisine: "Rolls", rating: 4.0, time: "22 mins", image: img("1550317138-10000687a72b") },
+  { id: 25, name: "Samosa Party", cuisine: "Snacks", rating: 4.3, time: "19 mins", image: img("1606787366850-de6330128bfc") },
+  { id: 26, name: "Cream Stone", cuisine: "Desserts", rating: 4.6, time: "17 mins", image: img("1499636136210-6f4ee915583e") },
+  { id: 27, name: "Burger Singh", cuisine: "Burgers", rating: 4.2, time: "21 mins", image: img("1550317138-10000687a72b") },
+  { id: 28, name: "La Pino'z", cuisine: "Pizza", rating: 4.3, time: "27 mins", image: img("1513104890138-7c749659a591") },
+  { id: 29, name: "Mad Over Donuts", cuisine: "Desserts", rating: 4.5, time: "16 mins", image: img("1585238342028-4c1c8bff8c80") },
+  { id: 30, name: "Bikanervala", cuisine: "Sweets, Snacks", rating: 4.4, time: "25 mins", image: img("1606787366850-de6330128bfc") },
+
+  { id: 31, name: "Giani's", cuisine: "Ice Cream", rating: 4.3, time: "15 mins", image: img("1499636136210-6f4ee915583e") },
+  { id: 32, name: "The Belgian Waffle", cuisine: "Desserts", rating: 4.5, time: "14 mins", image: img("1585238342028-4c1c8bff8c80") },
+  { id: 33, name: "Nizam's Kathi Roll", cuisine: "Rolls", rating: 4.2, time: "23 mins", image: img("1550317138-10000687a72b") },
+  { id: 34, name: "Tunday Kababi", cuisine: "Mughlai", rating: 4.6, time: "37 mins", image: img("1555992336-03a23c7b20ee") },
+  { id: 35, name: "Andhra Spice", cuisine: "South Indian", rating: 4.4, time: "31 mins", image: img("1604908176997-125f25cc6f3d") },
+  { id: 36, name: "Kerala Kitchen", cuisine: "Kerala Food", rating: 4.3, time: "28 mins", image: img("1604908176997-125f25cc6f3d") },
+  { id: 37, name: "Bombay Street", cuisine: "Street Food", rating: 4.2, time: "20 mins", image: img("1606787366850-de6330128bfc") },
+  { id: 38, name: "Udupi Palace", cuisine: "South Indian", rating: 4.4, time: "26 mins", image: img("1604908176997-125f25cc6f3d") },
+  { id: 39, name: "The Pasta Bowl", cuisine: "Italian", rating: 4.3, time: "29 mins", image: img("1593560708920-61dd98c46a4e") },
+  { id: 40, name: "Chopsticks", cuisine: "Chinese", rating: 4.5, time: "30 mins", image: img("1603133872878-684f208fb84b") },
+
+  { id: 41, name: "Spice Route", cuisine: "Indian", rating: 4.6, time: "33 mins", image: img("1555992336-03a23c7b20ee") },
+  { id: 42, name: "The Salad Bar", cuisine: "Healthy", rating: 4.1, time: "18 mins", image: img("1528735602780-2552fd46c7af") },
+  { id: 43, name: "Wrap It Up", cuisine: "Wraps", rating: 4.0, time: "22 mins", image: img("1550317138-10000687a72b") },
+  { id: 44, name: "Hot & Crispy", cuisine: "Fried Chicken", rating: 4.2, time: "24 mins", image: img("1550547660-d9450f859349") },
+  { id: 45, name: "The Dessert Heaven", cuisine: "Cakes", rating: 4.7, time: "19 mins", image: img("1585238342028-4c1c8bff8c80") },
+  { id: 46, name: "Royal Biryani", cuisine: "Biryani", rating: 4.5, time: "36 mins", image: img("1604908176997-125f25cc6f3d") },
+  { id: 47, name: "Momo Junction", cuisine: "Momos", rating: 4.3, time: "21 mins", image: img("1600891964092-4316c288032e") },
+  { id: 48, name: "The Grilled Hub", cuisine: "Grill", rating: 4.4, time: "32 mins", image: img("1555992336-03a23c7b20ee") },
+  { id: 49, name: "Flavours of Punjab", cuisine: "Punjabi", rating: 4.6, time: "34 mins", image: img("1555992336-03a23c7b20ee") },
+  { id: 50, name: "Ice Cream World", cuisine: "Desserts", rating: 4.5, time: "16 mins", image: img("1499636136210-6f4ee915583e") },
+];
+
+export default restaurants;

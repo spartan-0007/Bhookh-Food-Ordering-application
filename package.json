@@ -2,17 +2,21 @@
   "name": "bhookh-app",
   "version": "1.0.0",
   "description": "Food Ordering application",
-  "license": "ISC",
   "author": "Ujjwal Raj",
-  "type": "commonjs",
+  "license": "ISC",
+
   "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html",
     "test": "jest"
   },
+
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+
   "devDependencies": {
     "parcel": "^2.16.3"
-  },
-  "dependencies": {
-    "react": "^19.2.4",
-    "react-dom": "^19.2.4"
   }
 }

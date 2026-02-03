@@ -7,7 +7,7 @@
 }
 
 .app {
-  background-color: #f5f5f5;
+  background-color: #f5f7fb;
   min-height: 100vh;
 }
 
@@ -48,10 +48,27 @@
   padding: 30px;
 }
 
-.search {
-  font-size: 20px;
-  font-weight: bold;
+/* ========== FILTER BUTTON ========== */
+.filter {
   margin-bottom: 25px;
+}
+
+.filter-btn {
+  background: linear-gradient(135deg, #ff4d4d, #ff1a1a);
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 6px 14px rgba(255, 77, 77, 0.35);
+  transition: all 0.25s ease;
+}
+
+.filter-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(255, 77, 77, 0.45);
 }
 
 /* ========== RESTAURANT GRID ========== */
@@ -59,13 +76,12 @@
   display: flex;
   flex-wrap: wrap;
   gap: 25px;
-  justify-content: flex-start;
 }
 
-/* ========== RESTAURANT CARD (TALL ZOMATO STYLE) ========== */
+/* ========== RESTAURANT CARD ========== */
 .restaurant-card {
-  width: 280px;
-  min-height: 420px;              /* 🔥 Makes card taller */
+  width: 260px;
+  min-height: 360px;
   background: white;
   border-radius: 12px;
   overflow: hidden;
@@ -77,37 +93,77 @@
 }
 
 .restaurant-card:hover {
-  transform: translateY(-6px);   /* Smooth lift instead of zoom */
+  transform: translateY(-6px);
   box-shadow: 0 10px 22px rgba(0, 0, 0, 0.18);
 }
 
-/* Big food image */
+/* Food image */
 .res-image {
   width: 100%;
-  height: 260px;                  /* 🔥 Taller hero image */
+  height: 160px;
   object-fit: cover;
 }
 
-/* Restaurant name */
+/* Text */
 .restaurant-card h3 {
-  font-size: 22px;
-  padding: 14px 14px 6px;
+  font-size: 20px;
+  padding: 12px 14px 4px;
 }
 
-/* Cuisine / details */
 .restaurant-card h4 {
-  font-size: 15px;
+  font-size: 14px;
   padding: 4px 14px;
   color: #666;
 }
 
-/* Rating badge */
-.rating {
-  margin: 10px 14px 16px;
-  display: inline-block;
-  background-color: #267e3e;
-  color: white;
-  padding: 5px 10px;
-  border-radius: 6px;
-  font-size: 14px;
+/* ================================================= */
+/* ================= BLUISH SHIMMER UI ============= */
+/* ================================================= */
+
+.shimmer-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 30px;
+}
+
+.shimmer-card {
+  width: 260px;
+}
+
+/* 🔵 Blue shimmer blocks */
+.shimmer-bg {
+  background: linear-gradient(
+    90deg,
+    #e3f2fd 25%,
+    #bbdefb 37%,
+    #e3f2fd 63%
+  );
+  background-size: 400% 100%;
+  animation: shimmer 1.4s ease infinite;
+  border-radius: 10px;
+}
+
+.shimmer-img {
+  height: 160px;
+  margin-bottom: 12px;
+}
+
+.shimmer-line {
+  height: 15px;
+  margin-bottom: 10px;
+}
+
+.shimmer-line.short {
+  width: 60%;
+}
+
+/* Animation */
+@keyframes shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: -100% 0;
+  }
 }
